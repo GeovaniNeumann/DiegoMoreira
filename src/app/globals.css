@@ -395,7 +395,7 @@ header.scrolled {
   font-size: 1.5rem;
 }
 
-/* Hero Section com parallax e animação */
+/* Hero Section com animação */
 .hero {
   height: 100vh;
   display: flex;
@@ -425,17 +425,52 @@ header.scrolled {
   background: url('https://i.ibb.co/21DQyCsm/Design-sem-nome-7.png');
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
+  /* background-attachment: fixed; REMOVIDO */
   z-index: 0;
 }
 
 @keyframes scaleSlow {
-  0% {
-    transform: scale(1);
-  }
-  100% {
-    transform: scale(1.05);
-  }
+  0% { transform: scale(1); }
+  100% { transform: scale(1.05); }
+}
+
+/* Hero Section com animação */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 100%);
+  z-index: 1;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('https://i.ibb.co/21DQyCsm/Design-sem-nome-7.png');
+  background-size: cover;
+  background-position: center;
+  /* background-attachment: fixed; REMOVIDO */
+  z-index: 0;
+}
+
+@keyframes scaleSlow {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.05); }
 }
 
 /* Hero Section - Centralizado e Profissional */
@@ -474,7 +509,7 @@ header.scrolled {
   background: url('https://i.ibb.co/21DQyCsm/Design-sem-nome-7.png');
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
+  /* background-attachment: fixed; REMOVIDO */
   z-index: 0;
 }
 
@@ -520,7 +555,6 @@ header.scrolled {
   align-items: center;
 }
 
-/* Botões profissionais */
 .hero-buttons .btn {
   padding: 14px 35px;
   font-size: 1rem;
@@ -555,7 +589,6 @@ header.scrolled {
   box-shadow: 0 5px 20px rgba(37, 211, 102, 0.3);
 }
 
-/* Animações */
 @keyframes fadeInUp {
   from {
     opacity: 0;
@@ -567,45 +600,21 @@ header.scrolled {
   }
 }
 
-/* Responsividade */
 @media (max-width: 992px) {
-  .hero h1 {
-    font-size: 3.5rem;
-  }
-  
-  .hero p {
-    font-size: 1.1rem;
-  }
+  .hero h1 { font-size: 3.5rem; }
+  .hero p { font-size: 1.1rem; }
 }
 
 @media (max-width: 768px) {
-  .hero h1 {
-    font-size: 2.5rem;
-  }
-  
-  .hero p {
-    font-size: 1rem;
-  }
-  
-  .hero-buttons {
-    flex-direction: column;
-    width: 100%;
-  }
-  
-  .hero-buttons .btn {
-    width: 100%;
-    justify-content: center;
-  }
+  .hero h1 { font-size: 2.5rem; }
+  .hero p { font-size: 1rem; }
+  .hero-buttons { flex-direction: column; width: 100%; }
+  .hero-buttons .btn { width: 100%; justify-content: center; }
 }
 
 @media (max-width: 576px) {
-  .hero h1 {
-    font-size: 2rem;
-  }
-  
-  .hero p {
-    font-size: 0.9rem;
-  }
+  .hero h1 { font-size: 2rem; }
+  .hero p { font-size: 0.9rem; }
 }
 
 /* About Section com efeito de vidro */

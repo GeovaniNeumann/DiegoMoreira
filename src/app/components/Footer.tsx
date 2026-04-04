@@ -31,20 +31,20 @@ export default function Footer() {
           <div className="footer-links">
             <h4>Links Rápidos</h4>
             <ul>
-              <li><a onClick={() => scrollToSection('home')}>Início</a></li>
-              <li><a onClick={() => scrollToSection('about')}>Sobre</a></li>
-              <li><a onClick={() => scrollToSection('products')}>Produtos</a></li>
-              <li><a onClick={() => scrollToSection('testimonials')}>Depoimentos</a></li>
+              <li><span onClick={() => scrollToSection('home')} style={{cursor:'pointer'}}>Início</span></li>
+              <li><span onClick={() => scrollToSection('about')} style={{cursor:'pointer'}}>Sobre</span></li>
+              <li><span onClick={() => scrollToSection('products')} style={{cursor:'pointer'}}>Produtos</span></li>
+              <li><span onClick={() => scrollToSection('testimonials')} style={{cursor:'pointer'}}>Depoimentos</span></li>
             </ul>
           </div>
           
           <div className="footer-links">
             <h4>Produtos</h4>
             <ul>
-              <li><a onClick={() => scrollToSection('products')}>Perfumes Importados</a></li>
-              <li><a onClick={() => scrollToSection('products')}>Produtos Boticário</a></li>
-              <li><a onClick={() => scrollToSection('products')}>Cestas Personalizadas</a></li>
-              <li><a onClick={() => scrollToSection('products')}>Chocolates Finos</a></li>
+              <li><span onClick={() => scrollToSection('products')} style={{cursor:'pointer'}}>Perfumes Importados</span></li>
+              <li><span onClick={() => scrollToSection('products')} style={{cursor:'pointer'}}>Produtos Boticário</span></li>
+              <li><span onClick={() => scrollToSection('products')} style={{cursor:'pointer'}}>Cestas Personalizadas</span></li>
+              <li><span onClick={() => scrollToSection('products')} style={{cursor:'pointer'}}>Chocolates Finos</span></li>
             </ul>
           </div>
           
@@ -59,8 +59,8 @@ export default function Footer() {
         </div>
         
         <div className="copyright">
-          <p>&copy; 2025 Diego Moreira. Todos os direitos reservados.</p>
-          <p className="dev-credits">Desenvolvido por <a href="https://portifoliogeovani.netlify.app/" target="_blank" rel="noopener noreferrer" className="dev-link">Geovani Neumann</a>.</p>
+          <p>&copy; 2026 Diego Moreira. Todos os direitos reservados.</p>
+          <p className="dev-credits">Desenvolvido por <a href="https://portifolio-geovani.vercel.app/" target="_blank" rel="noopener noreferrer" className="dev-link">Geovani Neumann</a>.</p>
         </div>
       </div>
     </footer>

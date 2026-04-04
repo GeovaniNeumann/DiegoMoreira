@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useRef } from 'react';
+import { useState } from 'react';
 import NewsletterModal from './NewsletterModal';
 
 export default function Newsletter() {
@@ -18,8 +18,6 @@ export default function Newsletter() {
     type: 'info'
   });
   
-  const emailInputRef = useRef<HTMLInputElement>(null);
-
   const isValidEmail = (email: string): boolean => {
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     return emailRegex.test(email);
@@ -84,7 +82,7 @@ export default function Newsletter() {
       
       setEmail('');
       
-    } catch (error) {
+    } catch {
       showModal('Erro no Cadastro', 'Houve um problema ao cadastrar seu e-mail. Tente novamente.', 'error');
     } finally {
       setIsLoading(false);
@@ -106,7 +104,6 @@ export default function Newsletter() {
                 required 
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                ref={emailInputRef}
               />
               <button type="submit" className="btn btn-primary" disabled={isLoading}>
                 {isLoading ? <div className="loading"></div> : 'Cadastrar'}

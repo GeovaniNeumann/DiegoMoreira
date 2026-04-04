@@ -1,13 +1,13 @@
 /** @type {import("next").NextConfig} */
 const nextConfig = {
   images: {
-    domains: ["i.ibb.co"],
-  },
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
-  typescript: {
-    ignoreBuildErrors: true,
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "i.ibb.co",
+        pathname: "/**",
+      },
+    ],
   },
 }
 

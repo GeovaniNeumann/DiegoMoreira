@@ -13,14 +13,14 @@ export default function Hero() {
 
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background com overlay mais claro */}
+      {/* Background sem parallax */}
       <div 
         className="absolute inset-0 z-0"
         style={{
           backgroundImage: `linear-gradient(135deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.5) 100%), url('https://i.ibb.co/LdFH78zg/Design-sem-nome-26.png')`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
-          backgroundAttachment: 'fixed',
+          backgroundAttachment: 'scroll', // Removido o parallax (antes era 'fixed')
         }}
       >
         {/* Efeito de grão sutil */}

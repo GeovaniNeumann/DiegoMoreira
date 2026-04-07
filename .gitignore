@@ -1,1 +1,24 @@
-node_modules
+# Dependências
+node_modules/
+.pnp
+.pnp.js
+
+# Build do Next.js
+.next/
+out/
+
+# Produção
+build/
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ambientes/Senhas
+.env*.local
+
+# VS Code / Sistema
+.vscode/
+.DS_Store
+*.pem
